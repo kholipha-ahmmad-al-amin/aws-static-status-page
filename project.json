@@ -1,0 +1,14 @@
+{
+  "name": "aws-static-status-page",
+  "title": "AWS Static Status Page",
+  "niche": "deployable service status page for small products",
+  "target_user": "SaaS operators",
+  "primary_skill": "AWS deployment configuration",
+  "secondary_skills": "static hosting, incident communication",
+  "stack": "HTML5, CSS3, AWS S3, CloudFront",
+  "kind": "devops",
+  "workflow": "Update service statuses and publish a static status page artifact.",
+  "expected_output": "Status page with deployment notes.",
+  "logic": "status-page",
+  "language": ""
+}
